@@ -33,7 +33,7 @@ Atuo na construção de soluções mobile com foco em:
 - Arquitetura em Camadas
 - Separação de responsabilidades (SRP)
 - Clean Code
-- Gerenciamento de estado (Provider / Riverpod / Bloc)
+- Gerenciamento de estado (Riverpod)
 - Consumo estruturado de APIs REST
 - Tratamento de erros e exceções
 - Persistência local
